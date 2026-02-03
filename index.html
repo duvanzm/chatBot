@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatBot</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body class="bg-body-secondary">
+    <!-- contendor margin top  -->
+    <div class="container mt-5">
+      <div class="row">
+        <div class="col-md-6 mx-auto">
+          <!-- Card -->
+          <div class="card">
+            <!-- texto centrado y negrita -->
+            <div class="card-header text-center fw-bold bg-primary-subtle">
+              ChatBot
+            </div>
+            <!-- Mensajes -->
+            <div class="card-body bg-body-secondary chat">
+              <!-- Mensajes Recibidos -->
+              <div class="d-flex mb-2">
+                <div class="bg-light p-1 rounded msg-bot">Hola</div>
+              </div>
+              <!-- Mensajes Enviados -->
+              <div class="d-flex justify-content-end mb-2">
+                <div class="bg-primary p-1 rounded msg-user"></div>
+              </div>
+            </div>
+            <div class="card-footer bg-primary-subtle">
+              <div class="input-group">
+                <input
+                  type="text"
+                  class="form-control input-chat"
+                  name="chat"
+                  placeholder="Hola Escribe tu Mensaje ...."
+                />
+                <button class="btn btn-primary">Enviar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
